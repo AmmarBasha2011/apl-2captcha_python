@@ -1,0 +1,20 @@
+{
+  "name": "2captcha_python",
+  "package": "2captcha-python",
+  "version": "1.0.0",
+  "title": "مكتبة 2captcha_python — مكتبة twocaptcha للغة APL للغة APL",
+  "description": "مكتبة twocaptcha للغة APL. كلمات عربية للغة APL تلف حزمة twocaptcha.",
+  "entry": "2captcha_python_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "2captcha-python"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "2captcha_python"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-2captcha_python"
+}
