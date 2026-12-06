@@ -1,0 +1,10 @@
+{
+ "lib": "2captcha_python",
+ "repair": "table name was not a Python identifier, so the file could not compile",
+ "before": "2CAPTCHA_PYTHON_FUNCS = { (SyntaxError line 11: invalid decimal literal)",
+ "after": "L2CAPTCHA_PYTHON_FUNCS = {",
+ "words_before": 115,
+ "words_after": 87,
+ "word_mapping_identical": false,
+ "generator": "gen_lib3.py (leading L on the table name when the library name starts with a digit)"
+}
